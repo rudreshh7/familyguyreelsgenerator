@@ -112,6 +112,24 @@ dmypy.json
 
 # Project specific
 temp_*.mp3
+temp_*.png
+temp_image_*.png
 combined_audio.mp3
 output_video.mp4
 final_output_video.mp4
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

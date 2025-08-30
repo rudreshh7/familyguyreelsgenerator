@@ -1,0 +1,23 @@
+Stewie: Peter, explain to me your understanding of cloud computing. [testing, arms crossed]
+$Cloud Computing : ^CloudComputing^ $
+
+Peter: Easy! It's when your computer floats up in the sky like a cloud! [gesturing upward, confident]
+$Floating Computer : ^CloudSky^ $
+
+Stewie: [facepalm] No, you buffoon. It's the delivery of computing services over the internet. [exasperated]
+$Internet Services : ^InternetCloud^ $
+
+Peter: Oh, so like when I order pizza online, but instead of pizza, I get... computer stuff? [thinking hard]
+$Online Pizza : ^OnlineDelivery^ $
+
+Stewie: Surprisingly, that's not completely wrong. You're accessing resources remotely instead of locally. [grudging approval]
+$Remote Access : ^RemoteComputing^ $
+
+Peter: See? I get it! So Amazon has a bunch of computers in the sky making deliveries! [excited]
+$Amazon Cloud : ^AWSCloud^ $
+
+Stewie: They're in data centers, not the sky, but yes, Amazon Web Services is a major cloud provider. [correcting]
+$Data Center : ^DataCenter^ $
+
+Peter: Data centers... so like libraries but for computers! I'm on fire today! [celebrating]
+$Computer Library : ^ServerRoom^ $

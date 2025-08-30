@@ -1,0 +1,20 @@
+Peter: Hey Stewie, what's all this blockchain nonsense everyone's talking about? [confused, scratching head]
+$Blockchain Technology : ^Blockchain^ $
+
+Stewie: Ah, Peter, it's a distributed ledger technology that maintains a continuously growing list of records. [matter-of-fact]
+$Distributed Ledger : ^DistributedLedger^ $
+
+Peter: A what now? Is it like my checkbook but on the computer? [squinting]
+$Digital Checkbook : ^DigitalMoney^ $
+
+Stewie: In the most rudimentary sense, yes. But it's decentralized, meaning no single authority controls it. [slightly irritated]
+$Decentralized Network : ^DecentralizedNetwork^ $
+
+Peter: Ohhh, so it's like when Quagmire tries to organize the neighborhood watch - nobody's really in charge! [laughing]
+$Neighborhood Watch : ^Community^ $
+
+Stewie: That's... actually a decent analogy. Each block contains transaction data and is cryptographically linked to the previous block. [surprised]
+$Cryptographic Chain : ^Cryptography^ $
+
+Peter: Right! And when someone tries to cheat, everyone sees it, like when Joe claims he didn't eat my sandwich! [accusatory]
+$Transparency : ^Transparency^ $

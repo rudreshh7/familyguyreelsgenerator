@@ -1,7 +1,11 @@
-[Stewie: [annoyed, condescending] Peter, must you always be so utterly, undeniably ignorant?]
+Stewie: Peter, a question of utmost technical gravity! What precisely is a "load balancer"? [curious, slightly annoyed]
+$Load Balancers : ^LoadBalancers^ $
 
-[Peter: [confused, scratching head] What? I was just trying to figure out this "React" thing everyone's yapping about. Is it like, a new brand of cereal?]
+Peter: [chuckles, takes a sip of his beer] Oh, Stewie, that's easy! It's like when Lois makes too much macaroni and cheese, and you gotta split it up so everyone gets some, see? [simple, a bit proud]
+$Peter : ^network^ $
 
-[Stewie: [sighs dramatically] No, you imbecile! React is a JavaScript library for building user interfaces. It’s developed by Facebook, and it's quite prevalent in modern web development.]
+Stewie: [sighs dramatically] So, it distributes incoming network traffic across multiple servers. [correcting, impatient]
+$Traffic Distribution : ^TrafficDistribution^ $
 
-[Peter: [eyes widening] Ooh, Facebook! So it's like, for making your profile picture really react to stuff?]
+Peter: Exactly! So none of the servers get too tired. Like when I try to carry all the groceries in at once. [straining noise, then a laugh]
+$Tired Servers : ^Serverse^ $

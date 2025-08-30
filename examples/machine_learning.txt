@@ -1,0 +1,17 @@
+Stewie: Peter, do you have any comprehension of what "machine learning" actually entails? [condescending, intellectual]
+$Machine Learning Concept : ^MachineLearning^ $
+
+Peter: Oh, that's easy Stewie! It's like teaching a computer to learn stuff, but not too much or it gets all uppity like you! [confident, chuckling]
+$Computer Brain : ^AI^ $
+
+Stewie: [sighs] It's actually a subset of artificial intelligence that enables systems to automatically learn and improve from experience without explicit programming. [explaining patiently]
+$AI Neural Networks : ^NeuralNetwork^ $
+
+Peter: Right, so it's like when I learned to open beer cans with my teeth - practice makes perfect! [proud, demonstrating motion]
+$Beer Can Opening : ^BeerCan^ $
+
+Stewie: That's... surprisingly not entirely inaccurate. The algorithm does improve through iterative training. [grudgingly impressed]
+$Training Algorithm : ^Algorithm^ $
+
+Peter: See? I'm basically a machine learning expert! Now, can you teach the computer to make me a sandwich? [hopeful]
+$Sandwich Making : ^Sandwich^ $
