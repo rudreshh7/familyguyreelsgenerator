@@ -112,6 +112,7 @@ graph TD
 3. **Add background video** (optional)
    - Place `background.mp4` in the project directory
    - Or let the system generate a colored background
+   - **Note**: Due to GitHub file size limits, you'll need to provide your own background video file
 
 4. **Run the generator**
    ```bash
