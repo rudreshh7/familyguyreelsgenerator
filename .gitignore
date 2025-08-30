@@ -117,6 +117,7 @@ temp_image_*.png
 combined_audio.mp3
 output_video.mp4
 final_output_video.mp4
+background.mp4
 
 # System files
 .DS_Store
